@@ -1,0 +1,46 @@
+.shell {
+  min-height: 100vh;
+  background: #f4f7fb;
+}
+
+.header {
+  border-bottom: 1px solid #e7edf5;
+  background: rgba(255, 255, 255, 0.96);
+  backdrop-filter: blur(10px);
+}
+
+.navbar {
+  border-right: 1px solid #e7edf5;
+  background: #ffffff;
+}
+
+.navLink {
+  border-radius: 8px;
+  margin-bottom: 4px;
+  font-weight: 500;
+}
+
+.childNavLink {
+  border-radius: 8px;
+  margin: 2px 0 2px 12px;
+}
+
+.headerAction {
+  align-items: center;
+  border-radius: 8px;
+  color: #475569;
+  display: inline-flex;
+  gap: 6px;
+  padding: 7px 9px;
+
+  &:hover {
+    background: #eef4ff;
+    color: #1c64f2;
+  }
+}
+
+.main {
+  background:
+    radial-gradient(circle at top left, rgba(40, 125, 250, 0.10), transparent 32rem),
+    #f4f7fb;
+}
