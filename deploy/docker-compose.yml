@@ -1,0 +1,10 @@
+services:
+  wvpfront:
+    image: crpi-6ty60rr45g7d9i1q.cn-shanghai.personal.cr.aliyuncs.com/voyance/wvprs-front:test_latest
+    container_name: wvpfront
+    ports:
+      - "9080:80"
+    environment:
+      TZ: "Asia/Shanghai"
+      BASE_API: "http://192.168.31.164:6050/api/v1/wvprs/signal"
+      #BASE_API: "https://media.wvp.cowarobot.com/api/v1/wvprs/signal"
